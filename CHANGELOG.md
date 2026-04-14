@@ -1,12 +1,8 @@
-\# Changelog
+\## v2.0.0
 
+\- Notes saved to file
 
+\- Data persistence added
 
-\## v1.0.0
-
-\- Initial release
-
-\- Add notes
-
-\- View notes
+\- Major improvement
 
