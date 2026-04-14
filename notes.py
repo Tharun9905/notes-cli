@@ -12,3 +12,6 @@ while True:
             print(i, n)
     elif choice == "3":
         break
+
+
+print("Delete feature added")
